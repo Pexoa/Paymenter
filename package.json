@@ -8,16 +8,16 @@
         "build:admin": "npx tailwindcss --input ./resources/css/filament/admin/theme.css --output ./public/css/filament/admin/theme.css --config ./resources/css/filament/admin/tailwind.config.js --minify"
     },
     "devDependencies": {
-        "@tailwindcss/forms": "^0.5.10",
-        "@tailwindcss/typography": "^0.5.16",
-        "@tailwindcss/vite": "^4.1.11",
-        "easymde": "^2.20.0",
-        "laravel-vite-plugin": "^3.1",
-        "tailwindcss": "^4.1.11",
-        "vite": "^8.3"
+        "@tailwindcss/forms": "^0.5.11",
+        "@tailwindcss/typography": "^0.5.20",
+        "@tailwindcss/vite": "^4.3.5",
+        "easymde": "^2.21.0",
+        "laravel-vite-plugin": "^3.2.2",
+        "tailwindcss": "^4.3.5",
+        "vite": "^8.4.6"
     },
     "dependencies": {
-        "@alpinejs/anchor": "^3.15.3",
-        "@laravel/passkeys": "^0.4.0"
+        "@alpinejs/anchor": "^3.17.6",
+        "@laravel/passkeys": "^0.4.2"
     }
 }
